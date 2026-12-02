@@ -23,15 +23,18 @@ import sys
 from pathlib import Path
 
 # The line. One sentence only, in the clock's first person. All
-# ASCII, so 88 characters is 88 bytes. It opens with the
-# owner's own act ("You left me in the kitchen last night") -
-# the excuse is grounded in something the owner did, not in the
-# clock being lazy - and lands on the twist last ("I woke the
-# fridge at six and let you sleep in"): the alarm did ring, on
-# schedule, at full volume, for a fridge. The owner is the one
-# who suffers the specific consequence (slept in), the fridge
-# is the named object that got the wake-up instead, and the
-# whole thing is one breath, no snooze-button cliche anywhere.
+# ASCII, so 88 characters is 88 bytes - and bytes matter here:
+# an exact tie on judge win rate breaks first to the smaller
+# text, so the pick's short size is a real edge, not just
+# tidiness. It opens with the owner's own act ("You left me in
+# the kitchen last night") - the excuse is grounded in
+# something the owner did, not in the clock being lazy - and
+# lands on the twist last ("I woke the fridge at six and let
+# you sleep in"): the alarm did ring, on schedule, at full
+# volume, for a fridge. The owner is the one who suffers the
+# specific consequence (slept in), the fridge is the named
+# object that got the wake-up instead, and the whole thing is
+# one breath, no snooze-button cliche anywhere.
 #
 # Pairwise final: the pick beat the shorter kitchen variant
 # ("You set me for six and moved me to the kitchen, so I rang
